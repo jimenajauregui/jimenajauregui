@@ -6,9 +6,10 @@
 
 ### About Me
 
-I'm an interdisciplinary researcher working across **AI Safety, Sociotechnical Evaluations and the Social Sciences**. 
+I'm an interdisciplinary researcher working across **AI Safety, Sociotechnical Evaluations and the Social Sciences.**
 
-My background combines a **PhD in Social Sciences** (specialising in discourse analysis and communication) from the University of Buenos Aires with an **MSc in Data Science and AI** from Birkbeck, University of London. Here, you'll find my work investigating how meaning evolves across contexts, and how language models behave, degrade and influence human beliefs in complex environments.
+My background combines a **PhD in Social Sciences** (specialising in discourse analysis and communication) from the University of Buenos Aires with an **MSc in Data Science and AI** from Birkbeck, University of London. Here, you'll find my work investigating how meaning evolves across contexts and how language models behave, degrade and influence human beliefs in complex environments.
+
 ---
 
 ### Flagship Research Repositories
