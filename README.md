@@ -1,5 +1,5 @@
 # Jimena Jauregui, PhD, MSc
-**AI Safety & Evaluation Researcher | Quantitative Social Science, NLP & Statistical Modelling**  
+**AI Safety Researcher | PhD Social Sciences (UBA) & MSc Data Science & AI (Birkbeck, University of London) | Sociotechnical Evals & LLM behavior**  
 📍 London, UK | 🔗 [LinkedIn](https://www.linkedin.com/in/jimena-jauregui-jj) | ✉️ [jimenajauregui@gmail.com](mailto:jimenajauregui@gmail.com)
 
 ---
